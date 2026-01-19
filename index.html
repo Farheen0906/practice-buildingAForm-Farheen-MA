@@ -1,70 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Feedback Form</title>
+    <style>
+        body {
+            background-color: rgba(30, 143, 255, 0.268);
+        }
+
+        h1 {
+            color: rgb(49, 89, 163);
+        }
+    </style>
 </head>
 <body>
-  <h1> Feedback Form </h1>
- <form action="/submit" method="post">
+    <h1> Feedback Form </h1>
+    <form action="/submit" method="post">
 
-<!-- Name Input -->
-   <label for="full name">Full Name:</label>
-   <input type="text" id="full name" name="full name" minlength="8" placeholder="Enter your full name" required><br><br>
+        <!-- Name Input -->
+        <label for="full name">Full Name:</label>
+        <input type="text" id="full name" name="full name" minlength="8" placeholder="Enter your full name"
+            required><br><br>
 
-<!-- Email Input -->
-   <label for="email">Email:</label>
-   <input type="email" id="email" name="email" placeholder="example@example.com" size="30"required><br><br>
+        <!-- Email Input -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@example.com" size="30" required><br><br>
 
-<!-- Password Input -->
-   <label for="password">Password:</label>
-<input type="password" id="password" name="password" maxlength="15"  pattern=".*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
- placeholder="Must contain atleast one uppercase,lowercase,digit and must be min 8 char long"  size = "72" required><br><br>
+        <!-- Password Input -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" maxlength="15" pattern=".*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+            placeholder="Must contain atleast one uppercase,lowercase,digit and must be min 8 char long" size="72"
+            required><br><br>
 
-<!-- Feedback Category (Dropdown/Select Input)--> 
-<label for="category">Feedback Category:</label>
-<select id="category" name="category" >
-   <option value="performance" selected >Performance</option>
-   <option value="developmental">Developmental/Coaching </option>
-   <option value="constructive">Constructive/Corrective</option>
-   <option value="behavioral">Behavioral/Skills</option>
-   <option value="appreciation">Appreciation/Recognition</option>
-</select><br><br>
+        <!-- Feedback Category (Dropdown/Select Input)-->
+        <label for="category">Feedback Category:</label>
+        <select id="category" name="category">
+            <option value="performance" selected>Performance</option>
+            <option value="developmental">Developmental/Coaching </option>
+            <option value="constructive">Constructive/Corrective</option>
+            <option value="behavioral">Behavioral/Skills</option>
+            <option value="appreciation">Appreciation/Recognition</option>
+        </select><br><br>
 
-<!-- Contact Method -->
-   <fieldset>
-       <legend>Preferred Contact Method:</legend>
-       <label for="email-contact">
-           <input type="radio" id="email-contact" name="contact" value="email" checked> Email
-       </label>
-       <label for="phone-contact">
-           <input type="radio" id="phone-contact" name="contact" value="phone"> Phone
-       </label>
-   </fieldset><br><br>
+        <!-- Contact Method -->
+        <fieldset>
+            <legend>Preferred Contact Method:</legend>
+            <label for="email-contact">
+                <input type="radio" id="email-contact" name="contact" value="email" checked> Email
+            </label>
+            <label for="phone-contact">
+                <input type="radio" id="phone-contact" name="contact" value="phone"> Phone
+            </label>
+        </fieldset><br><br>
 
-   <!-- Interests -->
-   <fieldset>
-       <legend>Select Your Interests:</legend>
-       <label for="coding">
-           <input type="checkbox" id="coding" name="interests" value="coding" checked > Coding
-       </label>
-       <label for="design">
-           <input type="checkbox" id="design" name="interests" value="design"> Design
-       </label>
-        <label for="testing">
-           <input type="checkbox" id="testing" name="interests" value="design"> Testing
-       </label>
-</fieldset><br><br>
+        <!-- Interests -->
+        <fieldset>
+            <legend>Select Your Interests:</legend>
+            <label for="coding">
+                <input type="checkbox" id="coding" name="interests" value="coding" checked> Coding
+            </label>
+            <label for="design">
+                <input type="checkbox" id="design" name="interests" value="design"> Design
+            </label>
+            <label for="testing">
+                <input type="checkbox" id="testing" name="interests" value="design"> Testing
+            </label>
+        </fieldset><br><br>
 
-   <!-- Message -->
-   <label for="message">Message:</label>
-   <div style="text-align: left;">
-   <textarea id="message" name="message" rows="5" cols="80" placeholder="Write your message here"></textarea><br><br>
-</div>
-   <!-- Submit Button -->
-   <input type="submit" value="Submit">
-</form>
+        <!-- Message -->
+        <label for="message">Message:</label>
+        <div style="text-align: left;">
+            <textarea id="message" name="message" rows="5" cols="80"
+                placeholder="Write your message here"></textarea><br><br>
+        </div>
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+    </form>
 
 </body>
+
 </html>
